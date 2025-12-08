@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Study Partner</title>
+    <!-- Menggunakan Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            darkblue: '#214183',
+                            yellow: '#FFC100',
+                            lightyellow: '#FFCB27',
+                            softwhite: '#F5F7FA',
+                            gray: '#B0B0B0',
+                            blue: '#557FD9',
+                        }
+                    }
+                }
+            }
+        }
+        
+        // Fungsi switchPage tetap ada untuk kompatibilitas jika nanti dibutuhkan, 
+        // tapi saat ini semua link tutorial membuka tab baru (external link).
+        function switchPage(pageId) {
+            // Placeholder logic
+            window.scrollTo(0, 0);
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F5F7FA;
+        }
+        
+        .link-card {
+            transition: all 0.2s ease-in-out;
+        }
+        .link-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(33, 65, 131, 0.1), 0 4px 6px -2px rgba(33, 65, 131, 0.05);
+        }
+
+        /* Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center py-10 px-4">
+
+    <!-- 
+        Kontainer Utama:
+        - Mobile: max-w-md
+        - Desktop: max-w-5xl
+    -->
+    <main class="w-full max-w-md md:max-w-5xl bg-white rounded-3xl p-6 md:p-10 shadow-xl border border-brand-softwhite ring-1 ring-brand-gray/10 relative overflow-hidden">
+        
+        <!-- HEADER -->
+        <header class="text-center mb-8">
+            <h1 class="font-bold text-brand-darkblue tracking-tight text-3xl md:text-5xl leading-tight">
+                STUDY PARTNER
+            </h1>
+            
+            <h2 class="font-bold mt-1 text-brand-yellow drop-shadow-sm text-2xl md:text-3xl" style="-webkit-text-stroke: 0.5px #214183;">
+                made by @belajardariguru
+            </h2>
+
+            <p class="mt-4 font-medium text-brand-blue text-base md:text-xl">
+                Kumpulan alat AI cerdas untuk bantu kamu belajar lebih efektif.
+            </p>
+        </header>
+
+        <hr class="border-t-2 border-dashed border-brand-gray/50 my-8 w-3/4 mx-auto">
+
+        <!-- GRID CONTAINER -->
+        <div class="flex flex-col md:grid md:grid-cols-2 gap-4 w-full">
+
+            <!-- ITEM 1: Exam Question Generator -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/share/a98141313b20" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    </div>
+                    <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate">Exam Question Generator</span>
+                </a>
+                <a href="https://drive.google.com/file/d/1nreyFD-tUwaUwR-g5NJOYsE0YDVJ-6nP/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+            <!-- ITEM 2: Review Jurnal -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/share/3460cb179b72" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    </div>
+                    <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate">Review Jurnal</span>
+                </a>
+                <a href="https://drive.google.com/file/d/1fc04j_cJdrG-utFCgIlFbhA1-GrImfC4/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+            <!-- ITEM 3: Multifunction Mind Mapping -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/share/46c20f4af101" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M3 3v5h5"></path><path d="M21 3v5h-5"></path><path d="M3 21v-5h5"></path><path d="M21 21v-5h-5"></path><path d="M3 8l9 4"></path><path d="M21 8l-9 4"></path></svg>
+                    </div>
+                    <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate">Multifunction Mind Mapping</span>
+                </a>
+                <a href="https://drive.google.com/file/d/17jdrmc9rYkTdBliwpVN_d-2CMEteawPy/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+            <!-- ITEM 4: Simple Explain -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/share/635713a87114" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><line x1="12" y1="8" x2="12" y2="8.01"></line><line x1="12" y1="12" x2="12" y2="12"></line></svg>
+                    </div>
+                    <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate">Simple Explain</span>
+                </a>
+                <a href="https://drive.google.com/file/d/1j_Qdn56JN6PeFgJuQxHt0rlSp1JhuLWV/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+            <!-- ITEM 5: Analogy AI Image -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/share/3835cecc8fdc" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                    </div>
+                    <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate">Analogy AI Image</span>
+                </a>
+                <a href="https://drive.google.com/file/d/15Yj1yIZKc26Vff63SiJBEvB9vNhxfXvJ/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+            <!-- ITEM 6: Podcast of Journal Articles -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/share/2d522a6ba5d1" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <!-- Icon Headphones -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
+                    </div>
+                    <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate">Podcast of Journal Articles</span>
+                </a>
+                <a href="https://drive.google.com/file/d/1HMS7FBAwbXL5zzmKbDFact6vQ5wbUHAl/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+            <!-- ITEM 7: Analisis Keterbacaan Fry (BETA) -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/share/3c1f0ea53251" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <!-- Icon Eye/Read -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    </div>
+                    <div class="flex flex-col items-start justify-center overflow-hidden">
+                        <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate w-full">Analisis Keterbacaan Fry</span>
+                        <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-brand-lightyellow text-brand-darkblue border border-brand-yellow leading-none">Beta</span>
+                    </div>
+                </a>
+                <a href="https://drive.google.com/file/d/18iO2MnhbELxUUPuYWaQe8gvmByalCkjV/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+            <!-- ITEM 8: Kamus Digital Bahasa Indonesia (BETA) -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/share/76a45b931f8a" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <!-- Icon Book Open -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                    </div>
+                    <div class="flex flex-col items-start justify-center overflow-hidden">
+                        <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate w-full">Kamus Digital B. Indo</span>
+                        <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-brand-lightyellow text-brand-darkblue border border-brand-yellow leading-none">Beta</span>
+                    </div>
+                </a>
+                <a href="https://drive.google.com/file/d/1YX5_lq3JFW74TCiIG69e3j0ncyFmViKF/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+            <!-- ITEM 9: Note-Taking Cornell (BETA) -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/share/80231a80582e" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <!-- Icon Edit/Pen -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+                    </div>
+                    <div class="flex flex-col items-start justify-center overflow-hidden">
+                        <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate w-full">Note-Taking Cornell</span>
+                        <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-brand-lightyellow text-brand-darkblue border border-brand-yellow leading-none">Beta</span>
+                    </div>
+                </a>
+                <a href="https://drive.google.com/file/d/1MrWaoIEwEgVtR9pHkLIxjDsWZKcDOK3Z/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+            <!-- ITEM 10: GCall Assistant -->
+            <div class="flex gap-2 w-full h-20">
+                <a href="https://gemini.google.com/gem/1mYWrQTHZ7RqZ53mOp6XeGY6xENG8kKIW?usp=sharing" target="_blank" class="link-card flex-grow flex items-center bg-white border-2 border-brand-blue px-4 rounded-2xl group hover:border-brand-yellow cursor-pointer text-decoration-none h-full overflow-hidden">
+                    <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-brand-softwhite rounded-full flex items-center justify-center mr-3 group-hover:bg-brand-lightyellow transition-colors border border-brand-blue/20">
+                        <!-- Icon Phone/Call -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </div>
+                    <span class="text-brand-darkblue font-bold text-sm md:text-lg text-left whitespace-nowrap truncate">GCall Assistant</span>
+                </a>
+                <a href="https://drive.google.com/file/d/1SW1CD3sX5wR1IfT7cUWgiHt6rNebkrxG/view?usp=drive_link" target="_blank" class="link-card flex-shrink-0 w-20 md:w-24 flex flex-col items-center justify-center bg-brand-lightyellow border-2 border-brand-yellow rounded-2xl hover:bg-brand-yellow group cursor-pointer h-full text-decoration-none">
+                    <svg class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="none" stroke="#214183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8" fill="#214183"></polygon></svg>
+                    <span class="text-brand-darkblue font-bold text-[10px] md:text-xs">Tutorial</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- ABOUT SECTION -->
+        <footer class="mt-12 text-center border-t pt-6 border-brand-gray/30">
+            <p class="text-brand-darkblue/80 font-medium mb-2 text-sm md:text-base">
+                Dibuat oleh Andrie Hidayat 
+                <span class="text-brand-blue font-bold">@belajardariguru</span>
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-3 mt-4 text-xs md:text-sm">
+                <a href="https://www.instagram.com/belajardariguru_?igsh=M3Uwdjhzd2hwaXB4" target="_blank" class="inline-flex items-center justify-center px-4 py-2 bg-brand-darkblue text-white rounded-full hover:opacity-90 transition-opacity shadow-md shadow-brand-darkblue/20 h-10">
+                    <svg class="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    @belajardariguru_
+                </a>
+                <a href="https://www.instagram.com/menjadimuda_?igsh=Mm9jaHM5NDljOGg1" target="_blank" class="inline-flex items-center justify-center px-4 py-2 bg-white text-brand-blue border-2 border-brand-yellow rounded-full hover:bg-brand-softwhite transition-colors h-10">
+                    <svg class="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    @menjadimuda_
+                </a>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
